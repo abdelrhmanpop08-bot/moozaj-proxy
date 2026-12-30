@@ -1,8 +1,8 @@
-const express = require('express');
-const cors = require('cors');
-const { GoogleGenAI } = require('@google/gen-ai');
+import express from 'express';
+import cors from 'cors';
+import { GoogleGenAI } from '@google/genai';
 
-constapp = express();
+const app = express();
 app.use(cors());
 app.use(express.json());
 
