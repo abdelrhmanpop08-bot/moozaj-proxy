@@ -1,8 +1,8 @@
 const express = require('express');
 const cors = require('cors');
-const { GoogleGenAI } = require('@google/gen-ai');
+const { GoogleGenAI } = require('@google/genai');
 
-constapp = express();
+const app = express();
 app.use(cors());
 app.use(express.json());
 
@@ -14,7 +14,7 @@ app.post('/chat', async (req, res) => {
   try {
     const { prompt } = req.body;
     const response = await ai.models.generateContent({
-      model: 'gemini-1.5-flash',
+      model: 'gemini-3.8-flash',
       contents: prompt,
     });
     res.json({ reply: response.text });
